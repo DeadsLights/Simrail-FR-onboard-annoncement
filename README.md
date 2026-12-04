@@ -101,5 +101,22 @@ Mais mais mais, je n'allais pas laisser cet amas de son à moité rater pourrir 
 |Zdunska-wola|❌**Coupé trop tôt**|
 |Zgierz|✅Correct|
 
+> [!TIP]
+> Pour changer des fichier mp3 en wav, utilisez ce scripte python où vous voulez ^^
+```python
+> # importez les modules requis
+from os import path
+from pydub import AudioSegment
+
+# assignez le fichier
+input_file = "hello.mp3"
+output_file = "result.wav"
+
+# convertissez un mp3 en wav
+sound = AudioSegment.from_mp3(input_file)
+sound.export(output_file, format="wav")
+```
+
+
 > [!NOTE]
 > Je ferais une release quand tout les sons seront parfait. (Ou pas 😉)
